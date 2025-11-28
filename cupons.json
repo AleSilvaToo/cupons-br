@@ -1,0 +1,10 @@
+{
+  "sites": [
+    {
+      "site": "amazon.com.br",
+      "cupons": [
+        { "codigo": "EXEMPLO10", "descricao": "Cupom manual de exemplo" }
+      ]
+    }
+  ]
+}
